@@ -101,7 +101,7 @@ I started with **HTML and CSS**, got hooked on bringing pages to life with **Jav
 
 No PC? No problem. I built **CodeMini IDE** with AI as my coding partner: a code editor that runs right in the browser and works on mobile, so I can code from anywhere.
 
-<a href="https://the-code-mini-ide.vercel.app">
+<a href="https://codemini-ide.vercel.app">
   <img src="./assets/codemini.svg" alt="CodeMini IDE: file explorer, editor, live preview and console" width="100%" />
 </a>
 
@@ -132,7 +132,7 @@ No PC? No problem. I built **CodeMini IDE** with AI as my coding partner: a code
 
 <br/>
 
-[![Try CodeMini IDE](https://img.shields.io/badge/Try%20it%20live-CodeMini%20IDE-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://the-code-mini-ide.vercel.app)
+[![Try CodeMini IDE](https://img.shields.io/badge/Try%20it%20live-CodeMini%20IDE-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://codemini-ide.vercel.app)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -168,7 +168,7 @@ No PC? No problem. I built **CodeMini IDE** with AI as my coding partner: a code
 I'm open to **collaborations**, **code reviews** and **open-source contributions**. If you're building something and want another pair of eyes (or hands), say hi.
 
 [![Follow on GitHub](https://img.shields.io/badge/Follow-CoderCriss-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CoderCriss)
-[![CodeMini IDE](https://img.shields.io/badge/Try-CodeMini%20IDE-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://the-code-mini-ide.vercel.app)
+[![CodeMini IDE](https://img.shields.io/badge/Try-CodeMini%20IDE-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://codemini-ide.vercel.app)
 
 <!--
 Add your own links here, for example:
