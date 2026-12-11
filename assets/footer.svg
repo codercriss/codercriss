@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" width="760" height="150" role="img" aria-labelledby="t"><title id="t">Thanks for stopping by</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C63FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+  <clipPath id="c"><rect width="760" height="150"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <g fill="url(#g)" opacity=".35"><path d="M0 100 q95,-26 190,0 t190,0 t190,0 t190,0 t190,0 t190,0 t190,0 t190,0  L1520 150 L0 150 Z"><animateTransform attributeName="transform" type="translate" from="-380 0" to="0 0" dur="9s" repeatCount="indefinite"/></path></g>
+  <g fill="url(#g)" opacity=".8"><path d="M0 114 q95,-26 190,0 t190,0 t190,0 t190,0 t190,0 t190,0 t190,0 t190,0  L1520 150 L0 150 Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-380 0" dur="7s" repeatCount="indefinite"/></path></g>
+  <g font-family="'Fira Code','JetBrains Mono',Menlo,Consolas,monospace" font-size="20" font-weight="600" fill="#6C63FF" text-anchor="middle">
+    <text x="380" y="48" opacity="0">Thanks for stopping by!<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.3;0.34;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="380" y="48" opacity="0">Let's build something together<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.37;0.63;0.67;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="380" y="48" opacity="0">Keep building. Keep shipping.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.70;0.96;1" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+</g></svg>
